@@ -1,0 +1,12 @@
+streamlit
+langchain
+langgraph
+langchain-openai
+langchain-community
+faiss-cpu
+tiktoken
+pydantic
+typing-extensions
+requests
+beautifulsoup4
+python-dotenv
